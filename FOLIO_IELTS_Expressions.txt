@@ -1,0 +1,106 @@
+﻿稳步增长 | rise steadily | Task 1｜趋势
+从……增长至…… | rise from A to B | Task 1｜趋势
+从……下降至…… | fall from A to B | Task 1｜趋势
+达到……的峰值 | reach a peak of | Task 1｜趋势
+在……达到峰值 | peak at | Task 1｜趋势
+随后小幅回升 | recover slightly | Task 1｜趋势
+保持相对稳定 | remain relatively stable | Task 1｜趋势
+出现小幅波动 | fluctuate slightly | Task 1｜趋势
+略微上升 | edge up | Task 1｜趋势
+略微下降 | decline slightly | Task 1｜趋势
+持续增长 | continue to rise | Task 1｜趋势
+显著下降 | decline significantly | Task 1｜趋势
+分别为…… | stand at A and B, respectively | Task 1｜数据
+占最大比例 | account for the largest proportion | Task 1｜比例
+其次是…… | be followed by | Task 1｜排名
+与……相比 | compared with | Task 1｜比较
+与……不同 | in contrast to | Task 1｜比较
+两者之间的差距扩大 | the gap between the two widened | Task 1｜比较
+仍然远高于初始数值 | remain well above the initial figure | Task 1｜比较
+是……的三倍多 | be more than three times that of | Task 1｜倍数
+在整个时期内 | throughout the period | Task 1｜时间
+在期末 | by the end of the period | Task 1｜时间
+从……到……的十年期间 | over a ten-year period from A to B | Task 1｜时间
+呈现相似的分布规律 | show a similar distribution | Task 1｜图表
+呈现不同的趋势 | show a different pattern | Task 1｜图表
+发挥至关重要的作用 | play a vital role in | Task 2｜论证
+发挥关键作用 | play a pivotal role in | Task 2｜论证
+使某人能够做某事 | enable somebody to do something | Task 2｜句型
+帮助某人做某事 | help somebody do something | Task 2｜句型
+主要归因于 | be largely attributed to | Task 2｜原因
+主要源于 | stem largely from | Task 2｜原因
+有几个因素可以解释这一现象 | Several factors account for this phenomenon. | Task 2｜原因
+这一趋势可以归因于 | This trend can be attributed to | Task 2｜原因
+不再受到……的束缚 | no longer be constrained by | Task 2｜论证
+受到……的塑造／影响 | be shaped by | Task 2｜论证
+仅仅依靠……可能不足以…… | Relying solely on A may not be sufficient to do B. | Task 2｜句型
+树立积极的价值观 | instil positive values | Task 2｜教育
+理解……的后果 | understand the consequences of | Task 2｜教育
+识别行为问题 | identify behavioural problems | Task 2｜教育
+在早期阶段 | at an early stage | Task 2｜教育
+降低……的可能性 | reduce the likelihood of | Task 2｜因果
+减少接触不良影响 | reduce exposure to negative influences | Task 2｜因果
+促进性别平等 | promote gender equality | Task 2｜社会
+打破性别刻板印象 | break down gender stereotypes | Task 2｜社会
+传统的性别着装规范 | traditional gender-based clothing norms | Task 2｜社会
+个人喜好 | personal preferences | Task 2｜社会
+自由表达自己 | express oneself freely | Task 2｜社会
+社会观念的转变 | changing social attitudes | Task 2｜社会
+无性别服装 | gender-neutral clothing | Task 2｜社会
+获得广泛认可 | gain widespread acceptance | Task 2｜社会
+模糊……之间的界限 | blur the distinction between A and B | Task 2｜社会
+符合传统期望 | conform to traditional expectations | Task 2｜社会
+提供某人某物 | provide somebody with something | Task 2｜句型
+获取教育资源 | gain access to educational resources | Task 2｜教育
+采用灵活的工作安排 | adopt flexible working arrangements | Task 2｜工作
+缓解工作压力 | relieve work pressure | Task 2｜工作
+提高工作效率 | improve work efficiency | Task 2｜工作
+充分的休息 | adequate rest | Task 2｜工作
+重返工作岗位 | return to work | Task 2｜工作
+以充沛的精力 | with renewed energy | Task 2｜工作
+促进创新 | encourage innovation | Task 2｜发展
+创造更加多样化的环境 | create a more diverse environment | Task 2｜发展
+分配资源 | allocate resources | Task 2｜工作
+更高效地分配资源 | allocate resources more efficiently | Task 2｜工作
+节省下来的资金 | the money saved | Task 2｜工作
+投资于其他重要领域 | be invested in other important areas | Task 2｜工作
+建立相互信任 | build mutual trust | Task 2｜合作
+分享不同的观点 | share different perspectives | Task 2｜合作
+达成一致 | reach an agreement | Task 2｜合作
+权衡利弊 | weigh up the pros and cons | Task 2｜论证
+从长远来看 | in the long run | Task 2｜论证
+应对学业压力 | cope with academic pressure | Task 2｜教育
+稳步进步 | make steady progress | Task 2｜教育
+保持情绪健康 | maintain emotional well-being | Task 2｜教育
+评估信息 | evaluate information | Task 2｜科技
+盲目依赖人工智能 | rely blindly on AI | Task 2｜科技
+培养批判性思维 | develop critical thinking | Task 2｜科技
+树立好榜样 | set a good example | Task 2｜教育
+养成良好习惯 | develop good habits | Task 2｜教育
+向他人学习 | learn from others | Task 2｜教育
+耐心倾听 | listen patiently | Task 2｜沟通
+缓解孤独 | ease loneliness | Task 2｜社会
+相互理解 | mutual understanding | Task 2｜沟通
+社会和谐 | social harmony | Task 2｜社会
+加强区域联系 | strengthen regional connections | Task 2｜经济
+海外市场 | overseas markets | Task 2｜经济
+物流成本 | logistics costs | Task 2｜经济
+人口老龄化 | an aging population | Task 2｜社会
+减轻照护负担 | reduce the burden of care | Task 2｜社会
+碳中和 | carbon neutrality | Task 2｜环境
+能源转型 | energy transition | Task 2｜环境
+减少温室气体排放 | reduce greenhouse gas emissions | Task 2｜环境
+可持续城市发展 | sustainable urban development | Task 2｜环境
+确保公共安全 | ensure public safety | Task 2｜城市
+防止过度拥挤 | prevent overcrowding | Task 2｜城市
+限制游客数量 | limit the number of visitors | Task 2｜城市
+扩大人行道 | widen pedestrian walkways | Task 2｜城市
+增加事故风险 | increase the risk of accidents | Task 2｜城市
+在城市交通中发挥重要作用 | play an important role in urban transportation | Task 2｜城市
+进入职场 | enter the workforce | Task 2｜工作
+缺乏实践经验 | lack practical experience | Task 2｜工作
+建立……的坚实基础 | build a solid foundation in | Task 2｜教育
+平衡实践技能与学术知识 | strike a balance between practical skills and academic knowledge | Task 2｜教育
+把想法变成现实 | turn ideas into something real | 通用表达
+迈出第一步 | take the first step | 通用表达
+边做边学习和进步 | learn and improve along the way | 通用表达
